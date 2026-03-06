@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Mind: Geography Intelligence System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="main-header">
+    <nav class="nav-container">
+      <div class="logo">
+        <span class="logo-main">ATLAS MIND</span>
+        <span class="logo-sub">Geography Intelligence System</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#section1">Living Earth</a></li>
+        <li><a href="#section2">Planet Structure</a></li>
+        <li><a href="#section3">Climate</a></li>
+        <li><a href="#section4">Human Geo</a></li>
+        <li><a href="#section5">Civilization</a></li>
+        <li><a href="#section6">Map Intelligence</a></li>
+        <li><a href="#section7">Global Challenges</a></li>
+        <li><a href="#section8">Explorer Lab</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+    <div class="progress-bar-container">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="stars" id="stars"></div>
+    <div class="hero-content">
+      <div class="globe-container">
+        <svg class="globe-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="100" r="80" fill="none" stroke="#00d4aa" stroke-width="1" opacity="0.4"/>
+          <ellipse cx="100" cy="100" rx="80" ry="25" fill="none" stroke="#00d4aa" stroke-width="1" opacity="0.6" class="globe-ring-1"/>
+          <ellipse cx="100" cy="100" rx="80" ry="50" fill="none" stroke="#00ff88" stroke-width="0.8" opacity="0.4" class="globe-ring-2"/>
+          <ellipse cx="100" cy="100" rx="40" ry="80" fill="none" stroke="#00d4aa" stroke-width="1" opacity="0.6" class="globe-ring-3"/>
+          <ellipse cx="100" cy="100" rx="70" ry="80" fill="none" stroke="#0088ff" stroke-width="0.6" opacity="0.3" class="globe-ring-4"/>
+          <circle cx="100" cy="100" r="78" fill="rgba(0,212,170,0.05)"/>
+          <line x1="20" y1="100" x2="180" y2="100" stroke="#00d4aa" stroke-width="0.5" opacity="0.3"/>
+          <line x1="100" y1="20" x2="100" y2="180" stroke="#00d4aa" stroke-width="0.5" opacity="0.3"/>
+          <circle cx="100" cy="100" r="4" fill="#00ff88" opacity="0.9"/>
+        </svg>
+      </div>
+      <h1 class="hero-title">Explore the Intelligence of Earth</h1>
+      <p class="hero-tagline">Navigate the patterns, forces, and history that shape our world</p>
+      <a href="#section1" class="btn-primary">Begin Exploration</a>
+    </div>
+    <div class="jermiah-intro-card">
+      <div class="jermiah-avatar">
+        <div class="avatar-head"></div>
+        <div class="avatar-body"></div>
+      </div>
+      <div class="jermiah-text">
+        <span class="jermiah-name">Dr. Jermiah</span>
+        <blockquote class="jermiah-quote">"Geography is the hidden architecture of civilization"</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: THE LIVING EARTH -->
+  <section id="section1" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>THE LIVING EARTH</h2>
+      <p class="section-subtitle">Understanding our planet as an integrated system</p>
+    </div>
+
+    <div class="content-block">
+      <h3 class="subsection-title">What is Geography?</h3>
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="info-card-icon">🌍</div>
+          <h4>Physical Geography</h4>
+          <p>The science of natural features — landforms, climate, vegetation, soils, and water systems. Physical geography asks: what does the Earth look like, and why? It encompasses geomorphology (landforms), climatology, hydrology, and biogeography.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-card-icon">👥</div>
+          <h4>Human Geography</h4>
+          <p>The study of how human societies are distributed and organized across Earth's surface. It covers population, culture, economics, politics, and urban systems. Human geography asks: how do people interact with their environment and each other?</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-card-icon">🔗</div>
+          <h4>Environmental Geography</h4>
+          <p>The intersection of physical and human geography — examining human impact on natural systems and how environmental conditions shape societies. It includes sustainability, resource management, and climate adaptation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Earth's Four Great Systems</h3>
+      <div class="systems-grid">
+        <div class="system-card">
+          <div class="system-icon">🌬️</div>
+          <h4>Atmosphere</h4>
+          <p>A 480km-thick layer of gases (78% nitrogen, 21% oxygen) protecting and sustaining life. Regulates temperature, drives weather, and shields from radiation. The troposphere (0–12km) contains all weather.</p>
+        </div>
+        <div class="system-card">
+          <div class="system-icon">💧</div>
+          <h4>Hydrosphere</h4>
+          <p>All water on Earth — oceans (97.5%), ice caps (1.75%), groundwater (0.75%). Oceans cover 71% of Earth's surface, regulate climate through heat storage, and drive the water cycle that delivers freshwater to land.</p>
+        </div>
+        <div class="system-card">
+          <div class="system-icon">🪨</div>
+          <h4>Lithosphere</h4>
+          <p>The solid outer shell: crust plus upper mantle, broken into tectonic plates. Contains all minerals, rocks, and soils. Plate movement creates mountains, volcanoes, and earthquakes — reshaping geography over millions of years.</p>
+        </div>
+        <div class="system-card">
+          <div class="system-icon">🌿</div>
+          <h4>Biosphere</h4>
+          <p>All living organisms from deep ocean vents to mountain peaks. Interacts with all other spheres — plants alter atmosphere (oxygen), animals alter soils, microbes cycle nutrients. Biodiversity is highest in tropical regions.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- EARTH LAYERS INTERACTIVE DIAGRAM -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Interactive Earth Layers — Click a Layer</h3>
+      <div class="earth-layers-container">
+        <div id="earth-layers">
+          <div class="earth-layer" data-layer="inner-core">
+            <span class="layer-label">Inner Core</span>
+          </div>
+          <div class="earth-layer" data-layer="outer-core">
+            <span class="layer-label">Outer Core</span>
+          </div>
+          <div class="earth-layer" data-layer="mantle">
+            <span class="layer-label">Mantle</span>
+          </div>
+          <div class="earth-layer" data-layer="crust">
+            <span class="layer-label">Crust</span>
+          </div>
+        </div>
+        <div id="layers-info" class="layers-info-panel">
+          <div class="layers-info-default">
+            <span>👆 Click a layer to reveal its secrets</span>
+          </div>
+          <div class="layers-info-content" id="layers-info-content" style="display:none;">
+            <h4 id="layer-title"></h4>
+            <ul id="layer-facts"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PLATE TECTONICS -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Plate Tectonics</h3>
+      <p class="content-para">Earth's lithosphere is broken into approximately 15 major and several minor tectonic plates floating on the semi-molten asthenosphere. These plates move 2–15 cm per year — about the speed your fingernails grow. Over 250 million years ago, all continents formed one supercontinent called <strong>Pangaea</strong>. Continental drift split and rearranged the landmasses into their current positions.</p>
+      <div class="tectonics-grid">
+        <div class="tectonic-card">
+          <h4>🔀 Divergent Boundaries</h4>
+          <p>Plates move apart. Magma rises to fill the gap, creating new oceanic crust. The Mid-Atlantic Ridge is the longest mountain range on Earth — entirely underwater. Iceland sits on this ridge and is literally growing wider each year.</p>
+        </div>
+        <div class="tectonic-card">
+          <h4>⚡ Convergent Boundaries</h4>
+          <p>Plates collide. When oceanic meets continental crust, the denser oceanic plate subducts (dives under), creating deep ocean trenches and volcanic mountain chains. When two continental plates collide, they crumple to form massive mountain ranges like the Himalayas.</p>
+        </div>
+        <div class="tectonic-card">
+          <h4>↔️ Transform Boundaries</h4>
+          <p>Plates slide horizontally past each other, creating fault lines. The San Andreas Fault in California is a transform boundary where the Pacific Plate slides north relative to the North American Plate, causing frequent earthquakes in the region.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- LATITUDE AND LONGITUDE -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Latitude and Longitude</h3>
+      <div class="latlon-visual">
+        <div class="latlon-grid-vis">
+          <div class="grid-label equator">Equator (0°)</div>
+          <div class="grid-label tropic-cancer">Tropic of Cancer (23.5°N)</div>
+          <div class="grid-label tropic-capricorn">Tropic of Capricorn (23.5°S)</div>
+          <div class="grid-label arctic-circle">Arctic Circle (66.5°N)</div>
+          <div class="grid-label antarctic-circle">Antarctic Circle (66.5°S)</div>
+        </div>
+        <div class="latlon-text">
+          <p><strong>Latitude</strong> lines run horizontally (east-west). They measure how far north or south of the equator a location is (0°–90°). The equator divides Earth into Northern and Southern hemispheres.</p>
+          <p><strong>Longitude</strong> lines run vertically (north-south), meeting at the poles. They measure how far east or west of the Prime Meridian (0°, Greenwich, UK) a location is (0°–180°).</p>
+          <p>Together, latitude and longitude create a precise global coordinate system. Every point on Earth has a unique coordinate pair, like GPS coordinates used in navigation today.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUIZ 1 -->
+    <div class="content-block reveal">
+      <div id="quiz1" class="quiz-container">
+        <div class="quiz-header">
+          <span class="quiz-badge">KNOWLEDGE CHECK</span>
+          <h3>Why do most large civilizations develop near rivers?</h3>
+        </div>
+        <div class="quiz-options" id="quiz1-options">
+          <button class="quiz-option" data-index="0">A) Rivers are beautiful and scenic</button>
+          <button class="quiz-option" data-index="1">B) Rivers provide water, fertile soil, and transportation</button>
+          <button class="quiz-option" data-index="2">C) Mountains are too cold for habitation</button>
+          <button class="quiz-option" data-index="3">D) Oceans have too many dangerous storms</button>
+        </div>
+        <div class="quiz-feedback" id="quiz1-feedback"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: THE STRUCTURE OF THE PLANET -->
+  <section id="section2" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>THE STRUCTURE OF THE PLANET</h2>
+      <p class="section-subtitle">Continents, oceans, and the geography of land</p>
+    </div>
+
+    <div class="content-block reveal">
+      <p class="content-para">Earth's surface is divided into seven continents and five oceans (or sometimes classified as one World Ocean). Continents formed through billions of years of tectonic activity, volcanic eruptions, and erosion. Each continent has distinct geological histories, climate zones, biodiversity, and human civilizations shaped by its geography.</p>
+
+      <!-- CONTINENT CARDS -->
+      <h3 class="subsection-title">The Seven Continents</h3>
+      <div id="continents-grid" class="continents-grid">
+
+        <div class="continent-card" data-continent="africa">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🌍</span>
+            <h4>Africa</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>54 Countries</span><span>30.37M km²</span><span>1.4B People</span>
+            </div>
+            <p>The world's second-largest and second-most-populous continent straddles the equator and contains extraordinary geographic diversity — from the world's largest hot desert to vast tropical rainforests.</p>
+            <ul class="continent-features">
+              <li>🏜️ <strong>Sahara Desert</strong> — 9.2 million km², world's largest hot desert, stretching across 11 countries</li>
+              <li>🌊 <strong>Nile River</strong> — 6,650 km, world's longest river, flowing north through Sudan and Egypt</li>
+              <li>🌴 <strong>Congo Rainforest</strong> — 3.3 million km², second-largest tropical rainforest, harbor of incredible biodiversity</li>
+              <li>🏔️ <strong>Great Rift Valley</strong> — 8,000 km fracture zone running from Lebanon to Mozambique, site of human evolution</li>
+              <li>🏔️ <strong>Mount Kilimanjaro</strong> — 5,895m, Africa's highest peak, a free-standing volcanic mountain in Tanzania</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="continent-card" data-continent="asia">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🌏</span>
+            <h4>Asia</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>48 Countries</span><span>44.58M km²</span><span>4.7B People</span>
+            </div>
+            <p>Earth's largest continent by both area and population, home to the world's highest mountains, longest rivers, and largest deserts. Asia contains nearly 60% of the world's people.</p>
+            <ul class="continent-features">
+              <li>🏔️ <strong>Himalayas</strong> — formed ~50 million years ago when India crashed into Eurasia; Mt. Everest at 8,849m</li>
+              <li>🌊 <strong>Yangtze River</strong> — 6,300 km, longest river in Asia; Ganges (2,525 km) sacred to 1 billion Hindus</li>
+              <li>🏜️ <strong>Gobi Desert</strong> — 1.3 million km², cold desert spanning Mongolia and China</li>
+              <li>🌊 <strong>Caspian Sea</strong> — world's largest lake (inland sea), 371,000 km²</li>
+              <li>🌋 <strong>Kamchatka Peninsula</strong> — 160 active volcanoes on Russia's Pacific coast</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="continent-card" data-continent="europe">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🌍</span>
+            <h4>Europe</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>44 Countries</span><span>10.53M km²</span><span>748M People</span>
+            </div>
+            <p>The world's second-smallest continent by area, Europe has enormously shaped global history through exploration, colonization, and industrialization. Its temperate climate and navigable rivers enabled early agricultural civilizations.</p>
+            <ul class="continent-features">
+              <li>🏔️ <strong>Alps</strong> — 1,200 km arc from France to Austria; Mont Blanc at 4,808m</li>
+              <li>🌊 <strong>Rhine & Danube</strong> — major trade arteries; Danube flows through 10 countries</li>
+              <li>🌊 <strong>Mediterranean Sea</strong> — ancient "superhighway" connecting Europe, Africa, Asia</li>
+              <li>🌿 <strong>Scandinavian Peninsula</strong> — shaped by glaciers, home to fjords up to 1,300m deep</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="continent-card" data-continent="north-america">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🌎</span>
+            <h4>North America</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>23 Countries</span><span>24.71M km²</span><span>597M People</span>
+            </div>
+            <p>Third-largest continent, extending from the Arctic tundra to tropical Central America. Its geography ranges from the vast Great Plains to towering Rocky Mountains and diverse river systems.</p>
+            <ul class="continent-features">
+              <li>🏔️ <strong>Rocky Mountains</strong> — 4,800 km from New Mexico to British Columbia</li>
+              <li>🌊 <strong>Mississippi River</strong> — 3,730 km; drainage basin covers 40% of contiguous USA</li>
+              <li>🏜️ <strong>Grand Canyon</strong> — 1.6 km deep, carved by Colorado River over 5–6 million years</li>
+              <li>🌊 <strong>Great Lakes</strong> — 20% of world's surface freshwater in 5 interconnected lakes</li>
+              <li>❄️ <strong>Greenland</strong> — world's largest island, 80% ice-covered</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="continent-card" data-continent="south-america">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🌎</span>
+            <h4>South America</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>12 Countries</span><span>17.84M km²</span><span>434M People</span>
+            </div>
+            <p>Home to the world's largest rainforest and river system, South America has extraordinary biodiversity and dramatic topography shaped by the Andes Mountains along its western spine.</p>
+            <ul class="continent-features">
+              <li>🌊 <strong>Amazon River</strong> — 6,400 km; discharges 20% of all freshwater entering world's oceans</li>
+              <li>🌴 <strong>Amazon Rainforest</strong> — 5.5 million km², 10% of all species on Earth</li>
+              <li>🏔️ <strong>Andes Mountains</strong> — 7,000 km, world's longest continental mountain range</li>
+              <li>🏜️ <strong>Atacama Desert</strong> — driest non-polar desert on Earth; some areas have never had rain</li>
+              <li>🌊 <strong>Angel Falls</strong> — world's highest uninterrupted waterfall, 979m in Venezuela</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="continent-card" data-continent="antarctica">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🧊</span>
+            <h4>Antarctica</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>0 Permanent Residents</span><span>14M km²</span><span>~5,000 scientists</span>
+            </div>
+            <p>Earth's southernmost continent, covered by an ice sheet containing 70% of the world's freshwater. Governed by the Antarctic Treaty (1959), it is the only continent with no native human population.</p>
+            <ul class="continent-features">
+              <li>❄️ <strong>Ice Sheet</strong> — averages 2,160m thick; if melted, seas would rise ~60m</li>
+              <li>🌡️ <strong>Lowest Temperature</strong> — −89.2°C recorded at Vostok Station (1983)</li>
+              <li>💨 <strong>Windiest Continent</strong> — katabatic winds exceed 320 km/h on slopes</li>
+              <li>🏔️ <strong>Transantarctic Mountains</strong> — divide continent into East and West Antarctica</li>
+              <li>🐧 <strong>Wildlife</strong> — Emperor penguins, leopard seals, albatrosses thrive in surrounding ocean</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="continent-card" data-continent="australia">
+          <div class="continent-card-header">
+            <span class="continent-emoji">🌏</span>
+            <h4>Australia / Oceania</h4>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="continent-card-body">
+            <div class="continent-stats">
+              <span>14 Countries</span><span>8.53M km²</span><span>43M People</span>
+            </div>
+            <p>The smallest continent, Australia has been isolated for ~80 million years, producing unique fauna (kangaroos, platypus) found nowhere else. Oceania includes thousands of Pacific islands formed by volcanic activity.</p>
+            <ul class="continent-features">
+              <li>🪸 <strong>Great Barrier Reef</strong> — 2,300 km, world's largest coral reef system, visible from space</li>
+              <li>🏜️ <strong>The Outback</strong> — arid interior covering ~70% of the continent</li>
+              <li>🏔️ <strong>Uluru (Ayers Rock)</strong> — 348m sandstone monolith, sacred to Anangu people</li>
+              <li>🌊 <strong>Pacific Islands</strong> — Melanesia, Micronesia, Polynesia; islands formed by hotspot volcanoes</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- OCEANS SECTION -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">The World's Oceans</h3>
+      <div class="oceans-grid">
+        <div class="ocean-card">
+          <h4>🌊 Pacific Ocean</h4>
+          <div class="ocean-stats">
+            <span>165.25M km²</span>
+            <span>Deepest: Mariana Trench 11,034m</span>
+          </div>
+          <p>Largest ocean, covering 46% of Earth's water surface. Contains the Ring of Fire — a 40,000km arc of volcanoes and earthquake zones. The Philippine Sea Plate subducts beneath Mariana Plate creating the deepest known point on Earth.</p>
+        </div>
+        <div class="ocean-card">
+          <h4>🌊 Atlantic Ocean</h4>
+          <div class="ocean-stats">
+            <span>106.46M km²</span>
+            <span>Deepest: Puerto Rico Trench 8,376m</span>
+          </div>
+          <p>Second-largest ocean, separating the Americas from Europe and Africa. Contains the Mid-Atlantic Ridge, the longest mountain range on Earth. The Gulf Stream carries warm water from the Caribbean to Northern Europe, moderating its climate.</p>
+        </div>
+        <div class="ocean-card">
+          <h4>🌊 Indian Ocean</h4>
+          <div class="ocean-stats">
+            <span>70.56M km²</span>
+            <span>Deepest: Java Trench 7,258m</span>
+          </div>
+          <p>Third-largest ocean, bounded by Africa, Asia, and Australia. Monsoon-driven circulation patterns have historically enabled Arab, Indian, and East African trade. Warmest of all oceans due to limited north-south water exchange.</p>
+        </div>
+        <div class="ocean-card">
+          <h4>🧊 Arctic Ocean</h4>
+          <div class="ocean-stats">
+            <span>14.06M km²</span>
+            <span>Deepest: Litke Deep 5,450m</span>
+          </div>
+          <p>Smallest and shallowest ocean, centered on the North Pole and almost entirely surrounded by land. Covered by drifting sea ice; ice extent has declined ~40% since 1979 due to climate change, opening new shipping routes.</p>
+        </div>
+        <div class="ocean-card">
+          <h4>🌊 Southern Ocean</h4>
+          <div class="ocean-stats">
+            <span>21.96M km²</span>
+            <span>Deepest: South Sandwich Trench 7,236m</span>
+          </div>
+          <p>Encircles Antarctica and officially recognized as the fifth ocean in 2021. The Antarctic Circumpolar Current (the world's strongest ocean current) prevents warm subtropical water from warming Antarctica, keeping it frozen.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MOUNTAIN RANGES & RIVERS -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Major Mountain Ranges</h3>
+      <div class="data-table">
+        <div class="table-row table-header">
+          <span>Range</span><span>Location</span><span>Highest Peak</span><span>Length</span>
+        </div>
+        <div class="table-row"><span>Himalayas</span><span>South Asia</span><span>Everest 8,849m</span><span>2,400 km</span></div>
+        <div class="table-row"><span>Andes</span><span>South America</span><span>Aconcagua 6,961m</span><span>7,000 km</span></div>
+        <div class="table-row"><span>Rockies</span><span>North America</span><span>Elbert 4,399m</span><span>4,800 km</span></div>
+        <div class="table-row"><span>Alps</span><span>Europe</span><span>Mont Blanc 4,808m</span><span>1,200 km</span></div>
+        <div class="table-row"><span>Urals</span><span>Russia</span><span>Narodnaya 1,895m</span><span>2,500 km</span></div>
+        <div class="table-row"><span>Atlas</span><span>North Africa</span><span>Toubkal 4,167m</span><span>2,500 km</span></div>
+        <div class="table-row"><span>Transantarctic</span><span>Antarctica</span><span>Kirkpatrick 4,528m</span><span>3,500 km</span></div>
+      </div>
+
+      <h3 class="subsection-title" style="margin-top:2rem;">Major World Rivers</h3>
+      <div class="data-table">
+        <div class="table-row table-header">
+          <span>River</span><span>Continent</span><span>Length</span><span>Empties Into</span>
+        </div>
+        <div class="table-row"><span>Nile</span><span>Africa</span><span>6,650 km</span><span>Mediterranean Sea</span></div>
+        <div class="table-row"><span>Amazon</span><span>South America</span><span>6,400 km</span><span>Atlantic Ocean</span></div>
+        <div class="table-row"><span>Yangtze</span><span>Asia</span><span>6,300 km</span><span>East China Sea</span></div>
+        <div class="table-row"><span>Mississippi</span><span>North America</span><span>3,730 km</span><span>Gulf of Mexico</span></div>
+        <div class="table-row"><span>Yenisei</span><span>Asia</span><span>5,539 km</span><span>Kara Sea (Arctic)</span></div>
+        <div class="table-row"><span>Congo</span><span>Africa</span><span>4,700 km</span><span>Atlantic Ocean</span></div>
+        <div class="table-row"><span>Amur</span><span>Asia</span><span>4,444 km</span><span>Sea of Okhotsk</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: CLIMATE AND THE SUN -->
+  <section id="section3" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>CLIMATE AND THE SUN</h2>
+      <p class="section-subtitle">Solar energy, atmospheric circulation, and Earth's climate engine</p>
+    </div>
+
+    <div class="content-block reveal">
+      <p class="content-para">Climate is driven by a single energy source: the Sun. Solar radiation heats Earth's surface unevenly — tropical regions receive intense, direct sunlight year-round, while polar regions receive weak, angled sunlight. This temperature differential is the engine that drives all weather, ocean currents, and wind systems on Earth.</p>
+
+      <h3 class="subsection-title">Climate Zones</h3>
+      <div class="climate-zones-diagram">
+        <div class="climate-zone polar">
+          <span class="zone-label">POLAR</span>
+          <span class="zone-degrees">&gt;66.5°</span>
+          <span class="zone-desc">Permanent ice, extreme cold, minimal precipitation</span>
+        </div>
+        <div class="climate-zone subarctic">
+          <span class="zone-label">SUBARCTIC</span>
+          <span class="zone-degrees">60–66.5°</span>
+          <span class="zone-desc">Boreal forests (taiga), long cold winters, brief summers</span>
+        </div>
+        <div class="climate-zone temperate">
+          <span class="zone-label">TEMPERATE</span>
+          <span class="zone-degrees">40–60°</span>
+          <span class="zone-desc">Four distinct seasons, moderate rainfall, deciduous forests</span>
+        </div>
+        <div class="climate-zone subtropical">
+          <span class="zone-label">SUBTROPICAL</span>
+          <span class="zone-degrees">23.5–40°</span>
+          <span class="zone-desc">Hot dry summers, Mediterranean climates, desert zones near 30°</span>
+        </div>
+        <div class="climate-zone tropical">
+          <span class="zone-label">TROPICAL</span>
+          <span class="zone-degrees">0–23.5°</span>
+          <span class="zone-desc">Year-round heat, high rainfall near equator, monsoons</span>
+        </div>
+        <div class="climate-zone subtropical south">
+          <span class="zone-label">SUBTROPICAL</span>
+          <span class="zone-degrees">23.5–40°S</span>
+        </div>
+        <div class="climate-zone temperate south">
+          <span class="zone-label">TEMPERATE</span>
+          <span class="zone-degrees">40–60°S</span>
+        </div>
+        <div class="climate-zone subarctic south">
+          <span class="zone-label">SUBARCTIC</span>
+          <span class="zone-degrees">60–66.5°S</span>
+        </div>
+        <div class="climate-zone polar south">
+          <span class="zone-label">POLAR</span>
+          <span class="zone-degrees">&gt;66.5°S</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Atmospheric Circulation</h3>
+      <div class="wind-grid">
+        <div class="wind-card">
+          <h4>🌀 Hadley Cells</h4>
+          <p>Air heated at the equator rises, cools, and descends at ~30° latitude. This creates the tropics' constant rainfall (rising moist air) and the world's major deserts at 30° (descending dry air). The Sahara, Arabian, and Australian deserts all lie near this latitude.</p>
+        </div>
+        <div class="wind-card">
+          <h4>💨 Trade Winds</h4>
+          <p>Blow from subtropical high-pressure zones toward the equator, deflected westward by the Coriolis effect. Northeast trades in Northern Hemisphere, Southeast trades in Southern. These steady winds powered centuries of sailing trade and exploration.</p>
+        </div>
+        <div class="wind-card">
+          <h4>🌬️ Westerlies</h4>
+          <p>Prevailing winds blowing from west to east in the mid-latitudes (30–60°). They drive weather systems across North America, Europe, and the Southern Ocean. The powerful Southern Ocean westerlies, called the "Roaring Forties," are the strongest sustained winds on Earth.</p>
+        </div>
+        <div class="wind-card">
+          <h4>❄️ Polar Easterlies</h4>
+          <p>Cold, dry winds blowing from the polar high-pressure zones toward the mid-latitudes. Weak and irregular compared to other circulation cells. Where they meet the westerlies, the polar front forms — a zone of intense storm activity and changeable weather.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Ocean Currents</h3>
+      <p class="content-para">Ocean currents are the planet's thermal regulation system, transporting enormous quantities of heat from equatorial regions toward the poles. The <strong>Gulf Stream</strong> carries warm Caribbean water north along North America's coast then across the Atlantic to Western Europe — making London and Paris significantly warmer than their latitude would otherwise allow (similar latitude to parts of Canada). Without the Gulf Stream, Northern Europe's temperature would be roughly 5–10°C colder.</p>
+      <p class="content-para">The <strong>Thermohaline Circulation</strong> (global ocean conveyor belt) is a deep-water current system driven by differences in water temperature and salinity. Warm surface water flows toward the poles, cools and becomes denser, sinks, and flows back as deep cold currents. This 1,000-year journey circulates nutrients and regulates global climate.</p>
+    </div>
+
+    <!-- EARTH TILT SIMULATOR -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Earth Tilt Simulator</h3>
+      <p class="content-para">Earth's axial tilt of 23.5° causes the seasons. As Earth orbits the Sun, different hemispheres tilt toward or away from the Sun, receiving more or less direct sunlight. Adjust the tilt slider to see how different axial tilts would affect seasons.</p>
+      <div id="tilt-simulator" class="tilt-simulator">
+        <div class="tilt-controls">
+          <label for="tilt-slider">Axial Tilt: <span id="tilt-value">23.5</span>°</label>
+          <input type="range" id="tilt-slider" min="0" max="45" step="0.5" value="23.5" />
+          <div class="tilt-presets">
+            <button class="preset-btn" data-tilt="0">0° (No tilt)</button>
+            <button class="preset-btn active" data-tilt="23.5">23.5° (Earth today)</button>
+            <button class="preset-btn" data-tilt="45">45° (Extreme)</button>
+          </div>
+        </div>
+        <div class="tilt-visual">
+          <svg id="tilt-svg" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+            <!-- Orbit path -->
+            <ellipse cx="200" cy="100" rx="180" ry="80" fill="none" stroke="#00d4aa" stroke-width="0.5" stroke-dasharray="4,4" opacity="0.4"/>
+            <!-- Sun -->
+            <circle cx="200" cy="100" r="20" fill="#ffcc00" opacity="0.9"/>
+            <circle cx="200" cy="100" r="28" fill="none" stroke="#ffcc00" stroke-width="1" opacity="0.4"/>
+            <!-- Earth position (summer solstice) -->
+            <g id="earth-group-summer" transform="translate(350, 100)">
+              <circle cx="0" cy="0" r="18" fill="#1a4a8a" opacity="0.9"/>
+              <path id="day-side-summer" d="M0,-18 A18,18 0 0,1 0,18" fill="#2a6ab5" opacity="0.8"/>
+              <line id="tilt-axis-summer" x1="0" y1="-22" x2="0" y2="22" stroke="#00ff88" stroke-width="1.5" stroke-dasharray="3,2"/>
+            </g>
+            <!-- Earth position (winter solstice) -->
+            <g id="earth-group-winter" transform="translate(50, 100)">
+              <circle cx="0" cy="0" r="18" fill="#1a4a8a" opacity="0.9"/>
+              <path id="day-side-winter" d="M0,-18 A18,18 0 0,0 0,18" fill="#2a6ab5" opacity="0.8"/>
+              <line id="tilt-axis-winter" x1="0" y1="-22" x2="0" y2="22" stroke="#00ff88" stroke-width="1.5" stroke-dasharray="3,2"/>
+            </g>
+            <!-- Labels -->
+            <text x="350" y="130" fill="#00d4aa" font-size="9" text-anchor="middle">Summer (NH)</text>
+            <text x="50" y="130" fill="#00d4aa" font-size="9" text-anchor="middle">Winter (NH)</text>
+            <text x="200" y="87" fill="#ffcc00" font-size="9" text-anchor="middle">SUN</text>
+          </svg>
+        </div>
+        <div id="tilt-description" class="tilt-description">
+          <p>At <strong>23.5°</strong> — Earth's current tilt — seasons are moderate. The Northern Hemisphere receives most sunlight in June (summer) and least in December (winter). This tilt has been the key driver of human civilization's development in the temperate zones.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPANDABLE: DESERTS AT 30° -->
+    <div class="content-block reveal">
+      <div class="expandable-block">
+        <div class="expandable-trigger">
+          <h4>🏜️ Why are the world's great deserts at 30° latitude? <span class="expand-icon">+</span></h4>
+        </div>
+        <div class="expandable-content">
+          <p>At the equator, intense solar heating causes air to rise rapidly, cool, and release moisture as torrential rain — creating tropical rainforests. This air, now dry, travels north and south. At approximately 30° latitude, it descends. Descending air <strong>compresses and warms</strong>, causing any remaining moisture to evaporate rather than condense. The result: permanent high pressure zones with almost no rainfall. The Sahara, Arabian, Namib, Australian, and Atacama deserts all lie near 30°. This atmospheric pattern is called a <em>Hadley Cell</em>.</p>
+        </div>
+      </div>
+      <div class="expandable-block">
+        <div class="expandable-trigger">
+          <h4>🌴 Why are rainforests concentrated near the equator? <span class="expand-icon">+</span></h4>
+        </div>
+        <div class="expandable-content">
+          <p>The equator receives the most direct solar radiation year-round because the Sun is overhead at noon every day. This constant intense heating evaporates enormous amounts of ocean water and warms the land. Humid air masses rise, cool, and release rain daily — often in dramatic afternoon thunderstorms. The result: equatorial regions receive 2,000–4,000mm of rain annually (compared to 250mm for deserts). This consistent heat and rainfall creates perfect conditions for rainforest growth — high biodiversity, year-round growing season, and rapid nutrient cycling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: HUMAN GEOGRAPHY -->
+  <section id="section4" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>HUMAN GEOGRAPHY</h2>
+      <p class="section-subtitle">How humans distribute, organize, and interact with Earth</p>
+    </div>
+
+    <div class="content-block reveal">
+      <div class="human-geo-stats">
+        <div class="stat-card">
+          <div class="stat-number">54%</div>
+          <div class="stat-label">of world population lives in cities</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">90%</div>
+          <div class="stat-label">of humans live in Northern Hemisphere</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">11%</div>
+          <div class="stat-label">of Earth's land is farmland</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">8B</div>
+          <div class="stat-label">people share this planet</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Interactive Questions</h3>
+      <div class="qa-section">
+        <div class="expandable-block">
+          <div class="expandable-trigger">
+            <h4>❓ Why are most major cities near water? <span class="expand-icon">+</span></h4>
+          </div>
+          <div class="expandable-content">
+            <p>Water satisfies every foundational requirement for dense human settlement:</p>
+            <ul>
+              <li><strong>Drinking water:</strong> Essential — humans survive only 3 days without it</li>
+              <li><strong>Food production:</strong> Irrigation enables agriculture; rivers/coasts provide fish protein</li>
+              <li><strong>Transportation:</strong> Before roads, rivers and coastlines were the fastest routes to move goods and armies</li>
+              <li><strong>Trade:</strong> Ports concentrate wealth; rivers connect inland resources to coastal markets</li>
+              <li><strong>Defense:</strong> Rivers, bays, and moats create natural barriers</li>
+              <li><strong>Climate moderation:</strong> Water bodies buffer temperature extremes</li>
+            </ul>
+            <p><strong>Examples:</strong> London (Thames), New York (Hudson/Harbor), Cairo (Nile), Shanghai (Yangtze Delta), Tokyo (Tokyo Bay), Paris (Seine), Chicago (Lake Michigan), Mumbai (Arabian Sea coast)</p>
+          </div>
+        </div>
+        <div class="expandable-block">
+          <div class="expandable-trigger">
+            <h4>❓ Why did trade routes historically follow certain geographic paths? <span class="expand-icon">+</span></h4>
+          </div>
+          <div class="expandable-content">
+            <p>Pre-modern trade routes were dictated by <strong>terrain</strong> and <strong>climate</strong> — merchants and armies moved along the path of least resistance:</p>
+            <ul>
+              <li><strong>River valleys</strong> provided flat terrain, water, food, and navigation</li>
+              <li><strong>Mountain passes</strong> (specific low gaps in ranges) were the only viable routes through barriers; control of passes meant control of trade</li>
+              <li><strong>Coastal plains</strong> offered easy movement between productive agricultural lands</li>
+              <li><strong>Oasis cities</strong> in desert regions determined where Silk Road routes ran — water and shelter dictated stops</li>
+            </ul>
+            <p>The <strong>Silk Road</strong> (6,400km, China to Rome) followed the Fergana Valley, crossed Pamirs mountain passes, traced the Persian plateau's fertile edges, and hopped between oasis cities like Samarkand and Kashgar. Direct desert crossings were impossible; the route's 'S-curves' were geographic necessities, not arbitrary choices.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- POPULATION DENSITY BAR CHART -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Most Populous Countries (2024)</h3>
+      <div class="population-chart">
+        <div class="pop-bar-row">
+          <span class="pop-country">India</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:100%" data-pop="1.44B"></div></div>
+          <span class="pop-num">1.44B</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">China</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:99%" data-pop="1.42B"></div></div>
+          <span class="pop-num">1.42B</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">USA</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:24%" data-pop="340M"></div></div>
+          <span class="pop-num">340M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Indonesia</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:19%" data-pop="278M"></div></div>
+          <span class="pop-num">278M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Pakistan</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:16%" data-pop="231M"></div></div>
+          <span class="pop-num">231M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Brazil</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:15%" data-pop="216M"></div></div>
+          <span class="pop-num">216M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Nigeria</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:15%" data-pop="220M"></div></div>
+          <span class="pop-num">220M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Bangladesh</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:12%" data-pop="172M"></div></div>
+          <span class="pop-num">172M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Russia</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:10%" data-pop="144M"></div></div>
+          <span class="pop-num">144M</span>
+        </div>
+        <div class="pop-bar-row">
+          <span class="pop-country">Ethiopia</span>
+          <div class="pop-bar-container"><div class="pop-bar" style="width:9%" data-pop="127M"></div></div>
+          <span class="pop-num">127M</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: GEOGRAPHY AND CIVILIZATION -->
+  <section id="section5" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>GEOGRAPHY AND CIVILIZATION</h2>
+      <p class="section-subtitle">How terrain, water, and climate forged human history</p>
+    </div>
+
+    <div class="content-block reveal">
+      <p class="content-para">Geography is not destiny, but it is architecture. The rivers, mountains, seas, and climate of a region profoundly shape the cultures, economies, and political systems of the people who live there. Civilizations didn't choose their geography — they adapted to it, and that adaptation became their character. Understanding why Rome was where Rome was, or why China unified earlier than Europe, requires understanding the landscapes these societies inhabited.</p>
+
+      <!-- CASE STUDIES -->
+      <h3 class="subsection-title">Case Studies: Geography Shaping History</h3>
+      <div class="case-studies-grid">
+
+        <div class="case-study-card">
+          <div class="case-study-header">
+            <span class="case-study-emoji">🏺</span>
+            <div>
+              <h4>Nile River Civilizations</h4>
+              <span class="case-study-subtitle">Egypt, 3100 BCE – 30 BCE</span>
+            </div>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="case-study-body">
+            <p>The annual Nile flood cycle was Egypt's economic foundation. Each year, floodwaters receded leaving behind a 10–15cm layer of nutrient-rich black silt — free fertilizer, automatically delivered. In a landscape that was otherwise pure desert, this narrow strip of fertility supported one of antiquity's greatest civilizations.</p>
+            <ul>
+              <li>The flood's <strong>predictability</strong> (unlike Mesopotamia's destructive floods) enabled long-range agricultural planning and complex administration</li>
+              <li>Egypt's north-south river axis with desert flanks on both sides made it naturally <strong>defensible</strong> — fewer invasion routes than any comparable civilization</li>
+              <li>The Nile served as a <strong>transportation highway</strong>: prevailing winds blow north-to-south (upstream) while current flows south-to-north (downstream) — enabling two-way navigation by sail or current</li>
+              <li>Hieroglyphics partly developed for <strong>agricultural record-keeping</strong>: tracking flood levels, crop yields, and tax obligations</li>
+              <li>Limestone for the pyramids was quarried from the desert plateau immediately adjacent to the Nile — easy overland transport on flat terrain</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-study-card">
+          <div class="case-study-header">
+            <span class="case-study-emoji">⚓</span>
+            <div>
+              <h4>Mediterranean Trade Networks</h4>
+              <span class="case-study-subtitle">1200 BCE – 500 CE</span>
+            </div>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="case-study-body">
+            <p>The Mediterranean Sea was the ancient world's superhighway — an enclosed sea with predictable winds, short crossing distances, and hundreds of natural harbors. Civilizations that controlled Mediterranean trade dominated the ancient world.</p>
+            <ul>
+              <li><strong>Enclosed geography</strong> made navigation safer than open ocean — ships rarely lost sight of land</li>
+              <li>Phoenicia, Greece, Carthage, and Rome built <strong>naval empires</strong> because the sea lowered transaction costs for trade (moving goods by sea was 30x cheaper than by land)</li>
+              <li><strong>Cultural diffusion</strong> through ports: writing systems, religious ideas, architectural styles, and crops spread throughout the basin</li>
+              <li>Rome's <strong>grain supply from North Africa</strong> (Egypt, Tunisia) fed the city of Rome — a city that could not have been sustained without this maritime supply chain</li>
+              <li>The <strong>Mediterranean climate</strong> (mild wet winters, dry summers) is ideal for olive oil, wine, and grain — the three commodities that defined ancient Mediterranean trade</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-study-card">
+          <div class="case-study-header">
+            <span class="case-study-emoji">🐫</span>
+            <div>
+              <h4>The Silk Road</h4>
+              <span class="case-study-subtitle">200 BCE – 1400 CE</span>
+            </div>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="case-study-body">
+            <p>The Silk Road was not a road but a network of routes totalling ~6,400km from China to Rome. Every curve and detour on the route was a geographic necessity — a mountain range crossed, a desert avoided, an oasis reached.</p>
+            <ul>
+              <li><strong>Fergana Valley</strong> (modern Uzbekistan): fertile corridor between mountain ranges; source of famous "heavenly horses"</li>
+              <li><strong>Pamirs crossing</strong>: the "Roof of the World" — passes above 4,000m required months of preparation</li>
+              <li><strong>Persian Plateau route</strong>: flat enough for camel caravans; reliable water from qanat irrigation systems</li>
+              <li><strong>Gobi Desert split</strong> the route into northern (Oasis) and southern (Steppe) paths — caravans had to choose based on season</li>
+              <li>Oasis cities — <strong>Samarkand, Kashgar, Dunhuang</strong> — became cosmopolitan centers because geography funneled all trade through them</li>
+              <li>Not just silk: Buddhism, Islam, plague, printing, and papermaking all traveled these geographic corridors</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="case-study-card">
+          <div class="case-study-header">
+            <span class="case-study-emoji">🧊</span>
+            <div>
+              <h4>Arctic Survival — Inuit Adaptation</h4>
+              <span class="case-study-subtitle">~2500 BCE – present</span>
+            </div>
+            <span class="continent-toggle">+</span>
+          </div>
+          <div class="case-study-body">
+            <p>The Inuit adapted to perhaps the most extreme inhabitable environment on Earth — Arctic and sub-Arctic regions with temperatures below −40°C, months of total darkness, permafrost that prevents agriculture, and no trees. Every element of Inuit culture is a geographic adaptation.</p>
+            <ul>
+              <li><strong>Igloos</strong>: snow is an excellent insulator (trapped air pockets); interior can reach 0°C even when external temperature is −40°C</li>
+              <li><strong>Seal hunting</strong>: seals breathe through holes in sea ice (agloos) — Inuit would wait motionlessly for hours at holes; the only winter protein source</li>
+              <li><strong>Dog sleds</strong>: sea ice was a highway in winter — sleds could travel 100+ km/day across flat frozen ocean</li>
+              <li><strong>Animal-skin clothing</strong>: layered caribou hide traps air for insulation; waterproof seal skin for outer layers</li>
+              <li><strong>Kayak and umiak</strong> boats: essential for summer travel and hunting when ice broke up</li>
+              <li><strong>Diet</strong>: entirely animal protein and fat in winter — no plant foods available; raw seal liver provides Vitamin C (preventing scurvy)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GEOGRAPHICAL INFLUENCES -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Geographic Patterns in History</h3>
+      <div class="geo-patterns-grid">
+        <div class="pattern-card">
+          <h4>🏔️ Mountain Barriers</h4>
+          <ul>
+            <li><strong>Alps:</strong> Isolated the Italian Peninsula — Rome developed a distinct Latin culture; also why Hannibal crossing the Alps with elephants was so shocking (nearly impossible)</li>
+            <li><strong>Himalayas:</strong> Protected the Indian Subcontinent from Central Asian invasions; the few passes (Khyber Pass) were strategic chokepoints for all of South Asian history</li>
+            <li><strong>Andes:</strong> Created separate Atlantic and Pacific civilizations in South America; Inca built roads along the range, not across it</li>
+          </ul>
+        </div>
+        <div class="pattern-card">
+          <h4>🏝️ Island Geography</h4>
+          <ul>
+            <li><strong>Britain:</strong> Island status protected from continental invasions after 1066; enabled focus on maritime trade and eventual global empire — the English Channel was Britain's greatest strategic asset</li>
+            <li><strong>Japan:</strong> Geographic isolation allowed a unique culture to develop; the same isolation enabled rapid selective modernization after 1868 (Meiji Restoration)</li>
+            <li><strong>Ancient Greece:</strong> Mountainous peninsula with many islands — geography forced Greeks to become sailors and traders rather than agrarian empires</li>
+          </ul>
+        </div>
+        <div class="pattern-card">
+          <h4>🌊 River Civilizations</h4>
+          <ul>
+            <li><strong>Mesopotamia</strong> (Tigris/Euphrates): "Land between the rivers" — the first writing, law codes, and cities emerged here because river irrigation enabled food surpluses that freed people for specialized labor</li>
+            <li><strong>Indus Valley</strong> (Indus/Saraswati): Sophisticated urban planning at Mohenjo-daro and Harappa — remarkably advanced sanitation, standard weights, and peaceful trade network</li>
+            <li><strong>Yellow River</strong> (Huang He): "Mother River" of China — floods (called "China's Sorrow") also deposited rich loess soil; controlling the river was the defining challenge of Chinese statecraft</li>
+          </ul>
+        </div>
+        <div class="pattern-card">
+          <h4>🏜️ Desert Cultures</h4>
+          <ul>
+            <li><strong>Bedouin Nomadism:</strong> Arabian and Saharan deserts too harsh for fixed agriculture; nomadic pastoralism (moving herds between water sources) was the only sustainable strategy; tribal confederation replaced city-state politics</li>
+            <li><strong>Trans-Saharan Trade:</strong> Camel (domesticated ~1000 BCE) enabled Saharan crossing; gold, salt, and slaves traded across the desert; oasis cities like Timbuktu became wealthy from controlling these routes</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: MAP INTELLIGENCE -->
+  <section id="section6" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>MAP INTELLIGENCE</h2>
+      <p class="section-subtitle">Cartography, coordinates, and spatial thinking</p>
+    </div>
+
+    <div class="content-block reveal">
+      <p class="content-para">Maps are humanity's most powerful information technology — they compress the complexity of the physical world into a navigable representation. Every map makes choices: what to show, what to omit, how to project a curved surface onto a flat page. These choices reflect power, purpose, and perspective. Understanding how maps work is essential to understanding how we understand geography.</p>
+
+      <h3 class="subsection-title">Map Scale</h3>
+      <p class="content-para">Scale is the ratio between distance on the map and distance in reality. A scale of <strong>1:100,000</strong> means 1 centimeter on the map equals 1 kilometer on the ground (100,000 centimeters). Large-scale maps (1:10,000) show small areas in great detail — perfect for city navigation. Small-scale maps (1:10,000,000) show vast areas with little detail — useful for showing an entire continent.</p>
+    </div>
+
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Map Projections</h3>
+      <p class="content-para">Earth is a sphere; maps are flat. All projections distort reality — the question is what you choose to distort.</p>
+      <div class="projections-grid">
+        <div class="projection-card">
+          <div class="projection-vis mercator-vis">
+            <div class="proj-grid mercator-grid"></div>
+          </div>
+          <h4>Mercator Projection (1569)</h4>
+          <p><strong>Purpose:</strong> Navigation. Preserves angles (rhumb lines appear straight — essential for plotting compass courses).</p>
+          <p><strong>Distortion:</strong> Severely distorts size near the poles. Greenland appears as large as Africa, but Africa is actually 14× larger. Eurocentric — places Europe near the center and large.</p>
+          <p><strong>Use today:</strong> Most digital maps (Google Maps) use a modified Mercator because it works well at city/street scale.</p>
+        </div>
+        <div class="projection-card">
+          <div class="projection-vis peters-vis">
+            <div class="proj-grid peters-grid"></div>
+          </div>
+          <h4>Peters (Gall-Peters) Projection (1974)</h4>
+          <p><strong>Purpose:</strong> Political/social fairness. Equal area — every country's size on the map is proportional to its actual area.</p>
+          <p><strong>Distortion:</strong> Severely distorts shape. Countries are stretched or squished. The continents look unfamiliar to Western eyes — which was Peters' point.</p>
+          <p><strong>Use today:</strong> Favored by NGOs, development organizations, and some schools for its egalitarian representation of the Global South.</p>
+        </div>
+        <div class="projection-card">
+          <div class="projection-vis robinson-vis">
+            <div class="proj-grid robinson-grid"></div>
+          </div>
+          <h4>Robinson Projection (1963)</h4>
+          <p><strong>Purpose:</strong> General reference. A compromise — neither equal area nor perfectly conformal, but visually acceptable for both.</p>
+          <p><strong>Distortion:</strong> Moderate distortion of both size and shape, but neither extreme. The poles are shown as lines rather than points.</p>
+          <p><strong>Use today:</strong> Widely used for general world maps in education. Used by National Geographic from 1988 to 1998.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- COORDINATE TOOL -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Interactive Coordinate Locator</h3>
+      <p class="content-para">Enter latitude (−90 to 90, positive = North) and longitude (−180 to 180, positive = East) to identify where on Earth that coordinate is.</p>
+      <div id="coord-tool" class="coord-tool">
+        <div class="coord-inputs">
+          <div class="coord-input-group">
+            <label for="lat-input">Latitude (°N/S)</label>
+            <input type="number" id="lat-input" min="-90" max="90" step="0.1" placeholder="e.g. 51.5" />
+          </div>
+          <div class="coord-input-group">
+            <label for="lon-input">Longitude (°E/W)</label>
+            <input type="number" id="lon-input" min="-180" max="180" step="0.1" placeholder="e.g. -0.1" />
+          </div>
+          <button id="locate-btn" class="btn-primary">Locate</button>
+        </div>
+        <div id="coord-output" class="coord-output">
+          <span class="coord-output-placeholder">Enter coordinates above to identify the location</span>
+        </div>
+        <div class="coord-examples">
+          <span>Try: </span>
+          <button class="coord-example-btn" data-lat="0" data-lon="0">0°, 0°</button>
+          <button class="coord-example-btn" data-lat="51.5" data-lon="-0.1">London</button>
+          <button class="coord-example-btn" data-lat="40.7" data-lon="-74">New York</button>
+          <button class="coord-example-btn" data-lat="35.7" data-lon="139.7">Tokyo</button>
+          <button class="coord-example-btn" data-lat="-33.9" data-lon="151.2">Sydney</button>
+          <button class="coord-example-btn" data-lat="30" data-lon="31.2">Cairo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Topographic Maps & Contour Lines</h3>
+      <p class="content-para">Topographic maps show the three-dimensional shape of terrain on a two-dimensional surface using <strong>contour lines</strong> — lines connecting points of equal elevation. Where contour lines are close together, the terrain is steep; where they're far apart, the terrain is gentle. A cliff appears as nearly overlapping lines; a gentle valley as widely spaced curves. Reading topographic maps is a fundamental geographic skill for military navigation, urban planning, hydrological engineering, and outdoor recreation.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 7: GLOBAL CHALLENGES -->
+  <section id="section7" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>GLOBAL CHALLENGES</h2>
+      <p class="section-subtitle">Geographic dimensions of humanity's greatest problems</p>
+    </div>
+
+    <div class="content-block reveal">
+      <div class="challenges-grid">
+
+        <div class="challenge-card">
+          <div class="challenge-icon">🌡️</div>
+          <h4>Climate Change</h4>
+          <div class="challenge-stats">
+            <span>Sea level: +3.3mm/year</span>
+            <span>+1.1°C since 1880</span>
+          </div>
+          <p>Rising atmospheric CO₂ (now over 420 ppm, highest in 800,000 years) is warming the planet. Sea level rise threatens coastal cities home to hundreds of millions (Shanghai, Mumbai, Miami, Dhaka). Glacier retreat is reducing freshwater supplies for rivers fed by glacial melt (Ganges, Yangtze, Colorado). Climate zones are shifting poleward ~5km/year, forcing agricultural and ecological boundaries to move.</p>
+          <div class="challenge-solution">
+            <strong>Geographic responses:</strong> Managed coastal retreat, seawall construction (Netherlands' Delta Works), inland water storage infrastructure, drought-resistant crop development
+          </div>
+        </div>
+
+        <div class="challenge-card">
+          <div class="challenge-icon">💧</div>
+          <h4>Water Scarcity</h4>
+          <div class="challenge-stats">
+            <span>3% of water is fresh</span>
+            <span>2B lack safe water</span>
+          </div>
+          <p>Only 3% of Earth's water is freshwater; 69% of that is frozen in glaciers and ice caps; 30% is groundwater; only 1% is accessible surface water. Aquifer depletion is critical in North Africa (Libya's Nubian Sandstone Aquifer), Middle East, India's Punjab (breadbasket), and the American Great Plains (Ogallala Aquifer) — all being drawn down far faster than recharge rates.</p>
+          <div class="challenge-solution">
+            <strong>Geographic responses:</strong> Desalination plants (Gulf States), wastewater recycling, drip irrigation, international water treaties, aquifer recharge projects
+          </div>
+        </div>
+
+        <div class="challenge-card">
+          <div class="challenge-icon">🌆</div>
+          <h4>Urban Expansion</h4>
+          <div class="challenge-stats">
+            <span>Cities: 2% of land</span>
+            <span>75% of resources consumed</span>
+          </div>
+          <p>Cities cover only 2% of Earth's surface but consume 75% of natural resources and produce 75% of global waste. Megacities (10M+ population) — including Tokyo (37M), Delhi (33M), Shanghai (29M) — face geographic challenges of water supply, waste disposal, heat islands, and vulnerability to flooding. Rapid informal urbanization in the Global South creates slums on geographically marginal land (floodplains, steep slopes, contaminated areas).</p>
+          <div class="challenge-solution">
+            <strong>Geographic responses:</strong> Transit-oriented development, green infrastructure, urban heat island mitigation (rooftop gardens), flood-resilient zoning
+          </div>
+        </div>
+
+        <div class="challenge-card">
+          <div class="challenge-icon">🌋</div>
+          <h4>Natural Disasters</h4>
+          <div class="challenge-stats">
+            <span>Ring of Fire: 90% of earthquakes</span>
+            <span>Hurricanes &gt;26°C ocean</span>
+          </div>
+          <p>Natural disasters are fundamentally geographic — their occurrence, intensity, and human impact are all shaped by location. Earthquakes cluster at tectonic plate boundaries; the Ring of Fire around the Pacific accounts for 90% of world earthquakes. Tropical cyclones (hurricanes/typhoons) form over ocean water warmer than 26°C, steered by Coriolis effect, and intensify before hitting land. Bangladesh suffers among the world's worst floods because 75% of its land is in the Ganges-Brahmaputra-Meghna floodplain.</p>
+          <div class="challenge-solution">
+            <strong>Geographic responses:</strong> Seismic building codes, flood plain zoning restrictions, early warning systems, coastal mangrove restoration, Netherlands-style sea management
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEMPERATURE ANOMALY CHART -->
+    <div class="content-block reveal">
+      <h3 class="subsection-title">Global Temperature Anomaly Trend (1980–2024)</h3>
+      <p class="content-para">Temperature anomaly = difference from 20th-century average baseline. Positive values mean warmer than average. All values in °C.</p>
+      <div class="temp-anomaly-chart">
+        <div class="temp-chart-bars">
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 30px;" title="1980: +0.27°C"><span class="temp-year">1980</span></div>
+            <span class="temp-val">+0.27</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 35px;" title="1985: +0.12°C"><span class="temp-year">1985</span></div>
+            <span class="temp-val">+0.12</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 42px;" title="1990: +0.45°C"><span class="temp-year">1990</span></div>
+            <span class="temp-val">+0.45</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 55px;" title="1995: +0.38°C"><span class="temp-year">1995</span></div>
+            <span class="temp-val">+0.38</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 65px;" title="2000: +0.42°C"><span class="temp-year">2000</span></div>
+            <span class="temp-val">+0.42</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 75px;" title="2005: +0.68°C"><span class="temp-year">2005</span></div>
+            <span class="temp-val">+0.68</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 82px;" title="2010: +0.72°C"><span class="temp-year">2010</span></div>
+            <span class="temp-val">+0.72</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 90px;" title="2015: +0.87°C"><span class="temp-year">2015</span></div>
+            <span class="temp-val">+0.87</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar" style="height: 100px;" title="2020: +1.02°C"><span class="temp-year">2020</span></div>
+            <span class="temp-val">+1.02</span>
+          </div>
+          <div class="temp-bar-group">
+            <div class="temp-bar hottest" style="height: 120px;" title="2023: +1.45°C"><span class="temp-year">2023</span></div>
+            <span class="temp-val">+1.45</span>
+          </div>
+        </div>
+        <div class="temp-baseline">Baseline: 20th Century Average</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: EXPLORER LAB -->
+  <section id="section8" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>EXPLORER LAB — TEST YOUR KNOWLEDGE</h2>
+      <p class="section-subtitle">Three challenges to test your geographic intelligence</p>
+    </div>
+
+    <div class="lab-intro reveal">
+      <div class="lab-intro-text">
+        <p>Welcome to the Explorer Lab. Three challenges await — from continent identification to climate prediction to quick-fire true/false. Answer carefully; your rank depends on your total score across all three challenges.</p>
+      </div>
+      <div class="score-display" id="total-score-display" style="display:none;">
+        <div class="score-numbers">
+          <span id="total-score-text">Score: 0/20</span>
+          <span id="total-percentage">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CHALLENGE 1 -->
+    <div id="challenge1" class="challenge-section reveal">
+      <div class="challenge-header">
+        <span class="challenge-badge">CHALLENGE 1</span>
+        <h3>Country & Continent Identifier</h3>
+        <div class="challenge-progress-bar">
+          <div class="challenge-progress-fill" id="c1-progress"></div>
+        </div>
+      </div>
+      <div id="challenge1-game" class="challenge-game"></div>
+    </div>
+
+    <!-- CHALLENGE 2 -->
+    <div id="challenge2" class="challenge-section reveal">
+      <div class="challenge-header">
+        <span class="challenge-badge">CHALLENGE 2</span>
+        <h3>Climate Zone Predictor</h3>
+        <div class="challenge-progress-bar">
+          <div class="challenge-progress-fill" id="c2-progress"></div>
+        </div>
+      </div>
+      <div id="challenge2-game" class="challenge-game"></div>
+    </div>
+
+    <!-- CHALLENGE 3 -->
+    <div id="challenge3" class="challenge-section reveal">
+      <div class="challenge-header">
+        <span class="challenge-badge">CHALLENGE 3</span>
+        <h3>Geography Quick Fire — True or False</h3>
+        <div class="challenge-progress-bar">
+          <div class="challenge-progress-fill" id="c3-progress"></div>
+        </div>
+      </div>
+      <div id="challenge3-game" class="challenge-game"></div>
+    </div>
+
+    <!-- FINAL RANK DISPLAY -->
+    <div id="final-rank" class="final-rank" style="display:none;">
+      <div class="rank-badge" id="rank-badge">
+        <div class="rank-icon" id="rank-icon"></div>
+        <div class="rank-title" id="rank-title"></div>
+        <div class="rank-score" id="rank-score"></div>
+        <div class="rank-description" id="rank-description"></div>
+      </div>
+      <button id="restart-lab" class="btn-primary">Restart Challenges</button>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="content-section reveal">
+    <div class="section-header">
+      <div class="scan-line"></div>
+      <h2>ABOUT DR. JERMIAH</h2>
+      <p class="section-subtitle">The mind behind Atlas Mind</p>
+    </div>
+
+    <div class="about-container reveal">
+      <div class="profile-card">
+        <div class="scientist-avatar">
+          <div class="avatar-glasses"></div>
+          <div class="avatar-head-large">
+            <div class="avatar-hair"></div>
+            <div class="avatar-face">
+              <div class="avatar-eyes">
+                <div class="avatar-eye left"></div>
+                <div class="avatar-eye right"></div>
+              </div>
+              <div class="avatar-nose"></div>
+              <div class="avatar-smile"></div>
+            </div>
+          </div>
+          <div class="avatar-coat">
+            <div class="avatar-lapel left"></div>
+            <div class="avatar-lapel right"></div>
+            <div class="avatar-pocket"></div>
+          </div>
+        </div>
+        <h3 class="profile-name">Dr. Jermiah</h3>
+        <p class="profile-title">Geographer & Earth Systems Scientist</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-bio">
+          <p>Dr. Jermiah is a geographer and Earth systems scientist dedicated to making geographic knowledge accessible to everyone. With a background spanning physical geography, historical cartography, and environmental systems science, Dr. Jermiah has spent decades studying how the planet's landscapes, climates, and waterways have shaped the human story — from the first river civilizations to today's climate challenges.</p>
+          <p>The Atlas Mind project began as a personal mission: to create a resource that treats geography not as a collection of facts to memorize, but as the hidden architecture underlying everything that matters in human history. Why did empires rise where they did? Why are some countries rich and others poor? Why is the climate changing, and what does geography tell us about our options? These questions drive the Atlas Mind curriculum.</p>
+        </div>
+
+        <blockquote class="jermiah-featured-quote">
+          "Geography is the hidden architecture of civilization. Once you understand why mountains are where they are, why rivers flow to certain seas, why deserts exist at 30° latitude — you begin to see history not as a series of accidents, but as a set of responses to the profound logic of the physical world."
+          <cite>— Dr. Jermiah</cite>
+        </blockquote>
+
+        <div class="research-interests">
+          <h4>Research Interests</h4>
+          <div class="interests-grid">
+            <span class="interest-tag">🌡️ Climate Systems & Geographic Patterns</span>
+            <span class="interest-tag">🐫 Ancient Trade Route Analysis</span>
+            <span class="interest-tag">🌿 Human-Environment Interaction</span>
+            <span class="interest-tag">🗺️ Cartography & Spatial Intelligence</span>
+            <span class="interest-tag">🌍 Environmental Geography</span>
+            <span class="interest-tag">🏔️ Geomorphology & Landform Studies</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-main">ATLAS MIND</span>
+          <span class="logo-sub">Geography Intelligence System</span>
+        </div>
+        <p class="footer-tagline">Created by Scientist Jermiah</p>
+        <p class="footer-mission">Exploring the hidden architecture of our world</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-links-col">
+          <h5>Sections</h5>
+          <a href="#section1">Living Earth</a>
+          <a href="#section2">Planet Structure</a>
+          <a href="#section3">Climate & Sun</a>
+          <a href="#section4">Human Geography</a>
+          <a href="#section5">Civilization</a>
+        </div>
+        <div class="footer-links-col">
+          <h5>Tools</h5>
+          <a href="#section6">Map Intelligence</a>
+          <a href="#section7">Global Challenges</a>
+          <a href="#section8">Explorer Lab</a>
+          <a href="#about">About</a>
+          <a href="#hero">Top</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Atlas Mind: Geography Intelligence System · Created by Dr. Jermiah · All geographic data for educational purposes</p>
+    </div>
+  </footer>
+
+  <!-- JERMIAH HINT CARDS (dynamically shown) -->
+  <div id="jermiah-hint" class="jermiah-hint-floating" style="display:none;">
+    <div class="hint-avatar-small"></div>
+    <div class="hint-content">
+      <span class="hint-name">Dr. Jermiah</span>
+      <p id="hint-text"></p>
+    </div>
+    <button id="hint-dismiss" class="hint-dismiss">✕</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
