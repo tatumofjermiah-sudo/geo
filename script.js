@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initContinentCards();
   initTiltSimulator();
   initExpandables();
-  initCasestudyCards();
+  initCaseStudyCards();
   initCoordinateTool();
   initExplorerLab();
   initJermiahHints();
@@ -378,7 +378,7 @@ function initExpandables() {
 // ============================================================
 // CASE STUDY CARDS
 // ============================================================
-function initCasestudyCards() {
+function initCaseStudyCards() {
   const cards = document.querySelectorAll('.case-study-card');
   cards.forEach(card => {
     const header = card.querySelector('.case-study-header');
