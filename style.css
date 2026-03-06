@@ -694,7 +694,7 @@ strong { color: var(--ink-gold); }
   top: 8px;
   left: 50%;
   transform: translateX(-50%);
-  color: #80cc99;
+  color: var(--ink-gold);
 }
 
 .earth-layer[data-layer="mantle"] .layer-label {
@@ -823,7 +823,7 @@ strong { color: var(--ink-gold); }
 }
 
 .grid-label.equator { color: var(--parchment-dark); border-left-color: var(--parchment-dark); }
-.grid-label.arctic-circle, .grid-label.antarctic-circle { color: #aab8cc; border-left-color: #aab8cc; }
+.grid-label.arctic-circle, .grid-label.antarctic-circle { color: var(--text-secondary); border-left-color: var(--text-secondary); }
 
 .latlon-text { flex: 1; min-width: 250px; }
 .latlon-text p { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.7; margin-bottom: 0.75rem; }
